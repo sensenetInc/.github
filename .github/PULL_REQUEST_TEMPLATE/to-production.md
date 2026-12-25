@@ -41,7 +41,7 @@ What to watch, and for how long: logs, dashboards, error rates, key flows to try
 - [ ] Cluster manifests: this release's `base/` changes in `wildfire-k8s-clusters` promoted to `production` first (link), or none
 - [ ] Config and database changes for `production` handed to the platform team
 - [ ] Release time agreed, and someone available to roll back
-- [ ] Approved by a code owner and a release manager (the go/no-go)
+- [ ] Approved by platform, security and a release manager (the go/no-go); platform merges
 
 On merge, CI tags the version from `CHANGELOG.md`, creates its GitHub Release (with the PR titles since the last release); the platform release then publishes the
 notes on `releases.wildfires.app`, as worded on stage. Don't create the tag by hand: only CI can.
